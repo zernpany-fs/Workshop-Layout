@@ -1,0 +1,81 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+header {
+  padding: 16px 0px;
+  border-bottom: 1px solid rgb(229, 231, 235);
+  background: white;
+}
+
+.headtext {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  max-width: 960px;
+  margin: 0px auto;
+  padding: 0px 24px;
+}
+
+.left h1 {
+  font-weight: 800;
+  font-size: 18px;
+  color: rgb(37, 99, 235);
+}
+
+.right a {
+  color: rgb(55, 65, 81);
+  text-decoration: none;
+  font-weight: 100;
+  margin-left: 10px;
+  padding: 10px 14px;
+}
+
+.button {
+  color: white !important;
+  text-decoration: none;
+  padding: 7px 16px;
+  background: rgb(37, 99, 235);
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+main {
+  padding: 64px 0px;
+  background: rgb(248, 250, 252);
+}
+
+.maintext {
+  width: 100%;
+  max-width: 600px;
+  margin: 0px auto;
+  padding: 0px 24px;
+  text-align: center;
+}
+
+main h1 {
+  margin-bottom: 12px;
+  font-size: 36px;
+  line-height: 1.2;
+}
+
+main p {
+  margin: 0px 0px 28px;
+  font-size: 16px;
+  color: rgb(107, 114, 128);
+  line-height: 1.6;
+}
+
+main a {
+  display: inline-block;
+  padding: 12px 28px;
+  background: rgb(37, 99, 235);
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 15px;
+}
